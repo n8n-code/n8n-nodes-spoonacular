@@ -1,7 +1,7 @@
 {
   "name": "@n8n-dev/n8n-nodes-spoonacular",
-  "version": "1.0.0",
-  "description": "Spoonacular Nutrition, Recipe, and Food API allows you to access over thousands of recipes, thousands of ingredients, 800,000 food products, over 100,000 menu items, and restaurants. Our food o..",
+  "version": "1.0.1",
+  "description": "Spoonacular API: recipes, ingredients, food products, menu items, restaurants.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-spoonacular",
   "keywords": [
